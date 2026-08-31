@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "iron-reactor-particle",
+  "name": "Iron Reactor Particle",
+  "brandSubtitle": "DYNAMIC REACTOR SKIN",
+  "tagline": "A quiet reactor hangar with a pale structural hologram.",
+  "projectPrefix": "Select project · ",
+  "projectLabel": "◉  Select project",
+  "statusText": "IRON REACTOR ONLINE",
+  "quote": "BUILD THE FUTURE",
+  "image": "background.png",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.76,
+    "focusY": 0.49,
+    "safeArea": "left",
+    "taskMode": "ambient"
+  },
+  "colors": {
+    "background": "#04070a",
+    "panel": "#081018",
+    "panelAlt": "#101922",
+    "accent": "#65deee",
+    "accentAlt": "#a8f1fa",
+    "secondary": "#d2a85e",
+    "highlight": "#8c2f2a",
+    "text": "#edf9fc",
+    "muted": "#9db6bd",
+    "line": "rgba(101, 222, 238, .24)"
+  }
+}

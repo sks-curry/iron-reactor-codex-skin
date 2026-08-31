@@ -1,0 +1,53 @@
+[data-ds-part="root"] {
+  background-color: #04070a;
+  color: var(--ds-theme-color-text);
+}
+
+[data-ds-part="sidebar"] {
+  background-color: rgba(5, 10, 15, 0.76);
+  border-right-color: rgba(101, 222, 238, 0.17);
+  backdrop-filter: blur(22px) saturate(1.18);
+  box-shadow: 12px 0 32px rgba(0, 0, 0, 0.22);
+}
+
+[data-ds-part="main"] {
+  background-color: rgba(5, 10, 15, 0.30);
+  border-color: rgba(101, 222, 238, 0.16);
+  backdrop-filter: blur(2px) saturate(1.06);
+  box-shadow: -8px 0 28px rgba(0, 0, 0, 0.18);
+}
+
+[data-ds-part="header"] {
+  background-color: rgba(5, 10, 15, 0.38);
+  border-bottom-color: rgba(101, 222, 238, 0.12);
+  backdrop-filter: blur(12px);
+}
+
+[data-ds-part="message"] {
+  background-color: rgba(6, 12, 18, 0.34);
+  border-color: rgba(101, 222, 238, 0.12);
+  border-radius: 14px;
+}
+
+[data-ds-part="composer"] {
+  background-color: rgba(5, 10, 15, 0.84);
+  border-color: rgba(101, 222, 238, 0.23);
+  border-radius: 18px;
+  backdrop-filter: blur(20px) saturate(1.10);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.24);
+  transition-duration: 260ms;
+  transition-property: border-color, box-shadow, background-color;
+}
+
+[data-ds-part="composer"]:focus-visible {
+  border-color: rgba(101, 222, 238, 0.52);
+  box-shadow: 0 0 24px rgba(101, 222, 238, 0.18);
+}
+
+[data-ds-part="dialog"] {
+  background-color: rgba(5, 10, 15, 0.96);
+  border-color: rgba(101, 222, 238, 0.24);
+  border-radius: 16px;
+  backdrop-filter: blur(24px) saturate(1.08);
+  box-shadow: 0 16px 42px rgba(0, 0, 0, 0.32);
+}
