@@ -8,9 +8,6 @@
 </head>
 <body>
   <div class="ir-stage">
-    <div class="ir-particle-halo" aria-hidden="true"></div>
-    <img class="ir-particle" data-ir-particle src="../assets/particle-front.png" alt="" aria-hidden="true">
-
     <div class="ir-shell">
       <aside class="ir-sidebar">
         <div class="ir-brand"><i class="ir-brand-mark"></i><span>Codex</span></div>
@@ -26,12 +23,12 @@
       <main class="ir-main">
         <header class="ir-header">
           <span class="ir-title">动态皮肤预览</span>
-          <span class="ir-status" data-ir-status>IDLE</span>
+          <span class="ir-status">MARK LINK · STANDBY</span>
         </header>
         <section class="ir-content">
           <div class="ir-welcome">
             <h1>准备创造些什么？</h1>
-            <p>将鼠标持续放在右侧粒子结构上约半秒。人物会从正面平滑拉近，移开后复位，底层控件仍可点击。</p>
+            <p>将鼠标持续放在右侧装甲结构上约半秒。正面装甲会拉近，并依次启动面罩目光、结构扫描、方舟反应堆和工程遥测。</p>
             <div class="ir-composer">向 Codex 描述你的任务…</div>
           </div>
         </section>
@@ -40,13 +37,6 @@
     <div class="ir-hint">HOVER PARTICLE · 480ms TO FOCUS</div>
   </div>
 
-  <script src="../src/interaction.js"></script>
-  <script>
-    window.__IRON_REACTOR_PREVIEW__ = window.IronReactorInteraction.install({
-      particle: document.querySelector("[data-ir-particle]"),
-      status: document.querySelector("[data-ir-status]"),
-      holdMs: 480,
-    });
-  </script>
+  <script src="../dist/iron-reactor-overlay.bundle.js"></script>
 </body>
 </html>

@@ -11,14 +11,18 @@ fs.mkdirSync(dist, { recursive: true });
 fs.rmSync(staticDir, { recursive: true, force: true });
 fs.mkdirSync(staticDir, { recursive: true });
 
-const particlePath = path.join(root, "assets", "particle-front.png");
-const particleDataUrl = `data:image/png;base64,${fs.readFileSync(particlePath).toString("base64")}`;
 const interaction = fs.readFileSync(path.join(root, "src", "interaction.js"), "utf8");
 const overlayTemplate = fs.readFileSync(path.join(root, "src", "overlay.template.js"), "utf8");
-const overlay = overlayTemplate.replace("__PARTICLE_DATA_URL__", JSON.stringify(particleDataUrl));
+const blueprintPath = path.join(root, "assets", "armor-blueprint-front.png");
+const blueprintDataUrl = `data:image/png;base64,${fs.readFileSync(blueprintPath).toString("base64")}`;
+const backgroundPath = path.join(root, "assets", "background.png");
+const backgroundDataUrl = `data:image/png;base64,${fs.readFileSync(backgroundPath).toString("base64")}`;
+const overlay = overlayTemplate
+  .replace("__BLUEPRINT_DATA_URL__", JSON.stringify(blueprintDataUrl))
+  .replace("__BACKGROUND_DATA_URL__", JSON.stringify(backgroundDataUrl));
 fs.writeFileSync(path.join(dist, "iron-reactor-overlay.bundle.js"), `${interaction}\n${overlay}\n`, "utf8");
 
-fs.copyFileSync(path.join(root, "assets", "background-static.png"), path.join(staticDir, "background.png"));
+fs.copyFileSync(path.join(root, "assets", "background.png"), path.join(staticDir, "background.png"));
 fs.copyFileSync(path.join(root, "codex", "theme.json"), path.join(staticDir, "theme.json"));
 fs.copyFileSync(path.join(root, "codex", "theme.css"), path.join(staticDir, "theme.css"));
 
