@@ -27,6 +27,10 @@ powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\scripts\build.ps
 
 ## 预览
 
+![演示截图一](preview/presentation-1.png)
+
+![演示截图二](preview/presentation-2.png)
+
 直接打开 `preview/index.html`，将鼠标放在中右侧装甲上约半秒。
 
 ## 接入 Codex
