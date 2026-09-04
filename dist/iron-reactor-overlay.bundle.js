@@ -146,7 +146,7 @@
   style.id = "iron-reactor-overlay-style";
   style.textContent = `
     html { --ir-glass-x: 58%; --ir-glass-y: 32%; }
-    body > #root { position: relative; z-index: 1; }
+    body > #root { position: relative; z-index: 2; }
     body > #root main.bg-surface,
     body > #root main.main-surface {
       background: radial-gradient(720px circle at var(--ir-glass-x) var(--ir-glass-y), rgb(167 244 255 / 5%), transparent 58%), rgb(5 9 13 / 11%) !important;
@@ -189,7 +189,7 @@
     }
     #iron-reactor-background, #iron-reactor-overlay { position: fixed; inset: 0; overflow: hidden; pointer-events: none; contain: layout paint; --ir-x: var(--ir-parallax-x, 0px); --ir-y: var(--ir-parallax-y, 0px); --ir-sidebar-width: 275px; }
     #iron-reactor-background { z-index: 0; }
-    #iron-reactor-overlay { z-index: -1; }
+    #iron-reactor-overlay { z-index: 1; }
     #iron-reactor-background .ir-wallpaper { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; opacity: .96; filter: brightness(.78) saturate(.96) contrast(1.04); }
     #iron-reactor-background .ir-main-veil { position: absolute; inset: 0; background: linear-gradient(90deg, rgb(3 7 11 / 54%), rgb(3 7 11 / 48%) 46%, rgb(3 7 11 / 42%)); }
     #iron-reactor-background .ir-sidebar-veil { position: absolute; inset: 0 auto 0 0; width: var(--ir-sidebar-width); background: rgb(7 11 17 / 38%); border-right: 1px solid rgb(128 222 236 / 11%); box-shadow: 14px 0 34px rgb(0 0 0 / 18%); }
